@@ -1,0 +1,1 @@
+(()=>{const b=document.getElementById('toggle-notes');if(!b)return;const article=document.querySelector('.chapter-content');b.addEventListener('click',()=>{const hide=article.classList.toggle('notes-hidden');b.setAttribute('aria-pressed',String(hide));b.textContent=hide?'別訳・翻訳注も表示':'翻訳本文のみ';});})();
