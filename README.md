@@ -1,0 +1,1 @@
+# bible-literal-plural-v2
