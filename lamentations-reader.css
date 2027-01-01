@@ -1,0 +1,17 @@
+/* ホセア書専用：既存共通スタイルと他書のページを変更しない */
+.lamentations-reader .gen-source { font-size: .88em; color: inherit; opacity: .83; }
+.lamentations-reader .gen-section { margin-top: 1.6em; font-size: 1.25em; }
+.lamentations-reader .gen-verse-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.8; }
+.lamentations-reader .gen-verse-text br { line-height: 1.8; }
+.lamentations-reader bdi[lang="he"] { font-family: "Noto Sans Hebrew", "Arial", sans-serif; line-height: 1.8; }
+.lamentations-reader .verse-notes { overflow-wrap: anywhere; }
+.lamentations-reader .gen-summary { margin: 2rem 0; padding: 1rem; border: 1px solid #b9a58a; border-radius: 8px; }
+.lamentations-reader .gen-summary h2 { font-size: 1.25em; }
+.lamentations-reader .gen-summary h3 { font-size: 1.1em; margin-top: 1.2em; }
+.lamentations-reader .gen-table { overflow-x: auto; max-width: 100%; margin: .6rem 0; }
+.lamentations-reader .gen-table table { border-collapse: collapse; width: 100%; font-size: .95em; }
+.lamentations-reader .gen-table th, .lamentations-reader .gen-table td { border: 1px solid #b9a58a; padding: .45em .6em; text-align: start; vertical-align: top; }
+.lamentations-reader .gen-table th { font-weight: 700; }
+.lamentations-reader .chapter-content.notes-hidden .verse-notes { display:none !important; }
+
+.lamentations-reader .gen-source a { text-decoration: underline; }
