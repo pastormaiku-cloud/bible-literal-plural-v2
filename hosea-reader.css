@@ -1,0 +1,17 @@
+/* ホセア書専用：既存共通スタイルと他書のページを変更しない */
+.hosea-reader .gen-source { font-size: .88em; color: inherit; opacity: .83; }
+.hosea-reader .gen-section { margin-top: 1.6em; font-size: 1.25em; }
+.hosea-reader .gen-verse-text { min-width: 0; overflow-wrap: anywhere; line-height: 1.8; }
+.hosea-reader .gen-verse-text br { line-height: 1.8; }
+.hosea-reader bdi[lang="he"] { font-family: "Noto Sans Hebrew", "Arial", sans-serif; line-height: 1.8; }
+.hosea-reader .verse-notes { overflow-wrap: anywhere; }
+.hosea-reader .gen-summary { margin: 2rem 0; padding: 1rem; border: 1px solid #b9a58a; border-radius: 8px; }
+.hosea-reader .gen-summary h2 { font-size: 1.25em; }
+.hosea-reader .gen-summary h3 { font-size: 1.1em; margin-top: 1.2em; }
+.hosea-reader .gen-table { overflow-x: auto; max-width: 100%; margin: .6rem 0; }
+.hosea-reader .gen-table table { border-collapse: collapse; width: 100%; font-size: .95em; }
+.hosea-reader .gen-table th, .hosea-reader .gen-table td { border: 1px solid #b9a58a; padding: .45em .6em; text-align: start; vertical-align: top; }
+.hosea-reader .gen-table th { font-weight: 700; }
+.hosea-reader .chapter-content.notes-hidden .verse-notes { display:none !important; }
+
+.hosea-reader .gen-source a { text-decoration: underline; }
